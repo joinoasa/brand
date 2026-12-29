@@ -47,4 +47,4 @@ The script writes the real colors into each shape and builds the dark version. I
 
 ## Credits
 
-The full-color icons were drawn with ChatGPT image and SVG tools in an interactive session led by JC, then cleaned up with `tools/variants.py` (Claude). They're original work, shared under CC BY-SA 4.0 like the rest of this repo.
+The full-color icons were drawn with ChatGPT image and SVG tools in an interactive session, then cleaned up with `tools/variants.py` (Claude). They're original work, shared under CC BY-SA 4.0 like the rest of this repo.
